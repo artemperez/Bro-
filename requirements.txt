@@ -5,4 +5,4 @@ requests
 phonenumbers
 aiohttp
 colorlog
-python-decouple
+
